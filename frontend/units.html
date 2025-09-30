@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>واحدهای ساختمان</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>واحدهای ساختمان</h1>
+
+<form id="add-unit-form">
+  <input type="text" id="unit-number" placeholder="شماره واحد" required>
+  <input type="text" id="owner-name" placeholder="نام مالک">
+  <input type="text" id="tenant-name" placeholder="نام مستأجر">
+  <input type="number" step="0.01" id="area" placeholder="مساحت (متر مربع)">
+  <button type="submit">افزودن واحد</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>شماره واحد</th>
+      <th>مالک</th>
+      <th>مستأجر</th>
+      <th>مساحت</th>
+    </tr>
+  </thead>
+  <tbody id="units-table-body"></tbody>
+</table>
+
+<script type="module" src="js/units.js"></script>
+</body>
+</html>

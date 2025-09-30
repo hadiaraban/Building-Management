@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>مدیریت ساختمان‌ها</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>ساختمان‌ها</h1>
+
+  <form id="add-building-form">
+    <input type="text" id="building-name" placeholder="نام ساختمان" required>
+    <input type="text" id="building-address" placeholder="آدرس ساختمان">
+    <button type="submit">افزودن ساختمان</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>نام ساختمان</th>
+        <th>آدرس</th>
+      </tr>
+    </thead>
+    <tbody id="buildings-table-body"></tbody>
+  </table>
+
+  <script type="module" src="js/buildings.js"></script>
+</body>
+</html>
